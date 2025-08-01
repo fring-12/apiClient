@@ -1,0 +1,12 @@
+{
+  "name": "clevertap-api",
+  "version": "1.0.0",
+  "description": "Simple CleverTap API call using their documented Node.js approach",
+  "main": "clevertap-api.js",
+  "scripts": {
+    "start": "node clevertap-api.js"
+  },
+  "dependencies": {
+    "request": "^2.88.2"
+  }
+}
